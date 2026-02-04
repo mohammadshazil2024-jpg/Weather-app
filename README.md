@@ -39,7 +39,7 @@ A modern, real-time weather application built with Hono framework and Cloudflare
 
 - **Local Development**: http://localhost:3000
 - **Sandbox URL**: https://3000-i8cstlx6dmevz140x444a-a402f90a.sandbox.novita.ai
-- **GitHub**: Not yet deployed
+- **GitHub**: https://github.com/mohammadshazil2024-jpg/Weather-app
 - **Production**: Not yet deployed to Cloudflare Pages
 
 ## 📡 API Endpoints
@@ -234,9 +234,9 @@ webapp/
 ## 📦 Deployment Status
 
 - **Local Development**: ✅ Active
+- **GitHub**: ✅ Deployed - https://github.com/mohammadshazil2024-jpg/Weather-app
 - **Cloudflare Pages**: ❌ Not deployed yet
-- **GitHub**: ❌ Not pushed yet
-- **Last Updated**: 2026-02-01
+- **Last Updated**: 2026-02-04
 
 ## 🔧 Technologies Used
 
